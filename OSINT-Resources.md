@@ -1,10 +1,3 @@
-**Websites** 
-* [Darkness Gate](http://www.darknessgate.com/) 
-* [Oxford Analytica](http://www.oxan.com/) 
-* [Economist Intelligence Unit](https://www.eiu.com/home.aspx) 
-* [Janes](https://www.janes.com) 
-* [BBC Monitoring](https://monitoring.bbc.co.uk/login) 
-
 **Read Up on It** 
 * [NATO OSINT READER](http://www.au.af.mil/au/awc/awcgate/nato/osint_reader.pdf) 
 * [NATO OSINT HANDBOOK V1.2](https://archive.org/details/NATOOSINTHandbookV1.2/page/n6) 
@@ -17,13 +10,13 @@
 * [Google Exploit Database](https://www.exploit-db.com/google-hacking-database)
 * [Google Keyword Suggest Tool](http://tools.seochat.com/tools/suggest-tool)
 * [Google AdWords](https://adwords.google.com/home/tools/keyword-planner) 
-* [Google Trends] (https://www.google.com/trends) 
+* [Google Trends](https://www.google.com/trends) 
 * [One Look](www.onelook.com/reverse-dictionary.shtml)
 * [Google Advanced Image Search](https://www.google.com/advanced_image_search) 
 * [List of Indexable File Formats](https://google.com/support/enterprise/static/gsa/docs/admin/74/gsa_doc_set/file_formats.html) 
 
 **Free Tools** 
-* 
+* [Shodan](shodan.io)
 
 
 **Searching Sites** 
@@ -65,7 +58,14 @@
 * [Sedar - Canadian securities documents](www.sedar.com) 
 * [Commercial register list](https://www.commercial-register.sg.ch/home/wordwide.html) 
 
-** Paid Tools**
+**Websites** 
+* [Darkness Gate](http://www.darknessgate.com/) 
+* [Oxford Analytica](http://www.oxan.com/) 
+* [Economist Intelligence Unit](https://www.eiu.com/home.aspx) 
+* [Janes](https://www.janes.com) 
+* [BBC Monitoring](https://monitoring.bbc.co.uk/login) 
+
+**Paid Tools**
 * [Factive](https://www.dowjones.com/products/factiva/)
 * [LexisNexus](https://www.lexisnexis.com/en-us/gateway.page)
 * [InsideView](https://www.insideview.com/)
