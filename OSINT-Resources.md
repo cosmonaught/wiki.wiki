@@ -15,9 +15,34 @@
 * [Google Advanced Image Search](https://www.google.com/advanced_image_search) 
 * [List of Indexable File Formats](https://google.com/support/enterprise/static/gsa/docs/admin/74/gsa_doc_set/file_formats.html) 
 
-**Free Tools** 
-* [Shodan](shodan.io)
+**Metadata Search Tools** 
+* [etools.ch](www.etools.ch/search.do) 
+* [All The Internet](https://www.alltheInternet.com)
+* [Fagan Finder](www.faganfinder.com/engines) 
+* [izito.com](www.izito.com) 
+* [Metacrawler](www.metacrawler.com) 
+* [My All Search](https://www.myallsearch.com)
+* [Carrot2](http://search.carrot2.org/)
+* [elocalfinder](www.elocalfinder.com/HSearch.aspx) 
+* [Opentext](http://fqs.opentext.com/web.htm) 
 
+**Code Search Websites**
+* [Searchcode](https://searchcode.com) 
+* [Symbolhound](http://symbolhound.com) 
+* [Github Dorks](https://github.com/techgaun/github-dorks)
+
+**FTP Search Engines** 
+* [Global File Search](http://globalfilesearch.com)
+* [Archie](http://archie.icm.edu.pl/archie_eng.html)
+* [File Watcher](www.filewatcher.com)
+
+**IoT Search Tools** 
+* [Open Street Cam](https://www.openstreetcam.org/map) 
+* [Reolink](https://reolink.com/unsecured-ip-camera-list)
+* [Webcam-Network Project](www.the-webcam-network.com)
+
+**Free Tools** 
+* [Shodan](https://www.shodan.io)
 
 **Searching Sites** 
 * [loc.gov](https://www.loc.gov/)
