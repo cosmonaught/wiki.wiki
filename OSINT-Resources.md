@@ -1,9 +1,9 @@
 **Read Up on It** 
 * [NATO OSINT READER](http://www.au.af.mil/au/awc/awcgate/nato/osint_reader.pdf) 
 * [NATO OSINT HANDBOOK V1.2](https://archive.org/details/NATOOSINTHandbookV1.2/page/n6) 
-*[Intelligence Exploitation of the Internet Handbook](https://nsarchive2.gwu.edu/NSAEBB/NSAEBB436/docs/EBB-005.pdf)
-*[ARTICLE - Reshaping of US Intel with OSINT](https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/csi-studies/studies/vol.-56-no.-1/no-more-secrets-open-source-information-and-the-reshaping-of-u.s.-intelligence.html) 
-*[ARTICLE - How Google Searching Works](https://www.google.com/search/howsearchworks/) 
+* [Intelligence Exploitation of the Internet Handbook](https://nsarchive2.gwu.edu/NSAEBB/NSAEBB436/docs/EBB-005.pdf)
+* [ARTICLE - Reshaping of US Intel with OSINT](https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/csi-studies/studies/vol.-56-no.-1/no-more-secrets-open-source-information-and-the-reshaping-of-u.s.-intelligence.html) 
+* [ARTICLE - How Google Searching Works](https://www.google.com/search/howsearchworks/) 
  
 **Google Dorking** 
 * [Google Advanced Search](https://www.google.com/advanced_search)
